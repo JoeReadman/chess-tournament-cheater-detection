@@ -45,6 +45,9 @@ While built for a casual chess environment that rarely requires moderation, this
 - **Efficient storage management** with file archiving.
 - **Ad-hoc analysis** capability through Athena.
 
+## Acknowledgements
+Parts of JSON_Convert_And_Analysis.py were adapted from [asavis/chess_accuracy](https://github.com/asavis/chess_accuracy), used here under the terms of the [MIT License](https://opensource.org/licenses/MIT).
+
 ## Challenges & Solutions
 
 - **Filenames and folder structure** – The raw game data was provided in many nested subfolders. Filenames were often the same between subfolders if both players were the same for a different game.
